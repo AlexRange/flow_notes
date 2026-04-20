@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowNotes - Descarga APK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fuente elegante y futurista -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      /* Fondo con degradado inspirado en el logo */
+      background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #764ba2 100%);
+      color: #eaeaea;
+      min-height: 100vh;
+      scroll-behavior: smooth; /* scroll suave */
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(15, 15, 15, 0.85);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 24px;
+      color: #fff;
+    }
+
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: #00f2fe; }
+
+    section {
+      padding: 120px 40px 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 160px;
+    }
+
+    .hero-logo {
+      width: 200px;
+      height: auto;
+      margin: 0 auto 30px;
+      display: block;
+      filter: drop-shadow(0 0 25px rgba(0, 242, 254, 0.6));
+    }
+
+    .hero h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 48px;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #f0f0f0;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      line-height: 1.8;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #00f2fe;
+      color: #0f0f0f;
+      padding: 18px 40px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      transition: all 0.3s ease;
+    }
+    .download-btn:hover {
+      background: #4facfe;
+      transform: translateY(-2px);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 60px;
+    }
+
+    .feature {
+      background: rgba(15, 15, 30, 0.85);
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: transform 0.3s ease;
+    }
+    .feature:hover { transform: translateY(-4px); }
+
+    .feature-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+      color: #00f2fe;
+    }
+
+    .feature h3 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      font-size: 15px;
+      color: #ddd;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      color: #eee;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FlowNotes</h1>
+    <nav>
+      <a href="#features">Características</a>
+      <a href="#download">Descarga</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="download">
+    <img src="flowlogo.png" alt="FlowNotes Logo" class="hero-logo">
+    <h2>Tu bloc de notas inteligente</h2>
+    <p>
+      FlowNotes te ayuda a organizar ideas, tareas y recordatorios con un diseño moderno y profesional. 
+      Escribe notas rápidas, crea listas de verificación y recibe notificaciones para tus eventos importantes.
+    </p>
+    <a href="app-release.apk" class="download-btn" download>
+      📥 Descargar APK
+    </a>
+    <p class="version">Versión 1.0.0 • Compatible con Android 5.0+</p>
+  </section>
+
+  <section id="features">
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">📄</div>
+        <h3>Notas Simples</h3>
+        <p>Captura tus pensamientos en tarjetas limpias y organizadas.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">✅</div>
+        <h3>Checklists</h3>
+        <p>Gestiona tus tareas con casillas interactivas y seguimiento visual.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔔</div>
+        <h3>Recordatorios</h3>
+        <p>Recibe alertas en tu dispositivo para no olvidar reuniones o pendientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    FlowNotes • Tu asistente personal de notas
+  </footer>
+</body>
+</html>
